@@ -6,7 +6,6 @@ Inserts a new document into the database.
 
 Inserts many documents into the database.
 ### `get(query: Union[dict, int], one: bool = False, return_indices=False, query_by_index=False) -> List[dict]`
-#### Indices is spelled wrong in the current version, it will be fixed next release.
 - - `query` - When not querying by index (default), send a dict where all keys and values must be contained within the document to have it returned. [Example](https://github.com/Xd-pro/ScarletDB/wiki/Examples#query).
 - - `one` - If true, documents only need to match one of the key value pairs in `query`.
 - - `return_indices` - If true, get will return an index of `list` rather than a document.
